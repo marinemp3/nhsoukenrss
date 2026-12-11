@@ -7,15 +7,8 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 22:59:08 +0900</lastBuildDate>
-    <pubDate>Fri, 04 Dec 2026 22:59:08 +0900</pubDate>
-    <item>
-      <title>韓国、半導体の価格上昇が消費者物価を押し上げ ― パソコン、スマートフォンなど幅広い電子機器に波及 ―</title>
-      <link>https://www.jri.co.jp/page.jsp?id=114606</link>
-      <description>韓国、半導体の価格上昇が消費者物価を押し上げ ― パソコン、スマートフォンなど幅広い電子機器に波及 ― - 日本総研 アジア・新興国経済レポート</description>
-      <guid isPermaLink="true">https://www.jri.co.jp/page.jsp?id=114606</guid>
-      <pubDate>Fri, 24 Jul 2026 00:00:00 +0900</pubDate>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 06:50:59 +0900</lastBuildDate>
+    <pubDate>Sat, 12 Dec 2026 06:50:59 +0900</pubDate>
     <item>
       <title>中国経済展望2026年８月号：内需主因で景気は大幅減速</title>
       <link>https://www.jri.co.jp/file/report/china/pdf/16863.pdf</link>
@@ -358,6 +351,13 @@
       <description>米ＡＩ半導体規制強化、東南アジアのデータセンター投資に逆風 ― 中国需要の縮小と資金調達環境の悪化が重石に ― - 日本総研 アジア・新興国経済レポート</description>
       <guid isPermaLink="true">https://www.jri.co.jp/page.jsp?id=125759</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>ＡＩブームの韓国で深刻化する若者の就職問題</title>
+      <link>https://www.jri.co.jp/page.jsp?id=125791</link>
+      <description>ＡＩブームの韓国で深刻化する若者の就職問題 - 日本総研 アジア・新興国経済レポート</description>
+      <guid isPermaLink="true">https://www.jri.co.jp/page.jsp?id=125791</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
